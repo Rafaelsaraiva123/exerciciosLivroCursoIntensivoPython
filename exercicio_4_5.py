@@ -1,0 +1,7 @@
+lista_milhao = list(range(1, 1000001))
+min_value = min(lista_milhao)
+max_value = max(lista_milhao)
+sum_value = sum(lista_milhao)
+print(f"O valor mínimo é {min_value}")
+print(f"O valor máximo é {max_value}")
+print(f"A soma dos valores da lista é {sum_value}")
